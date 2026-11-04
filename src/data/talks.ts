@@ -7,6 +7,31 @@ import type { Entry } from "./types";
 export const talks: Entry[] = [
   // ---- 2026 ----
   {
+    title: "Beyond the Demo: What It Actually Takes to Run an AI Agent in Production",
+    url: "https://x.com/tristaZero/status/2114295555278958635",
+    date: "2026-10-25",
+    source: "AWS Community Day Hong Kong 2026",
+    kind: "talk",
+    featured: false,
+  },
+  {
+    title: "What Shrinks, What Grows in the Agent Harness — and Why AI Gateway Is One Answer",
+    url: "https://x.com/tristaZero/status/2102243135225295056",
+    date: "2026-09-22",
+    source: "Webinar · Taiwan",
+    kind: "talk",
+    featured: false,
+  },
+  {
+    title: "AWS Heroes Summit 2026",
+    url: "https://x.com/tristaZero/status/2085499790876664233",
+    date: "2026-08-06",
+    source: "AWS Heroes",
+    kind: "talk",
+    featured: false,
+    role: "Attendee",
+  },
+  {
     title: "Hands-on with AI, Agents & Harness",
     url: "https://x.com/tristaZero/status/2070004850075767164",
     date: "2026-06-25",
