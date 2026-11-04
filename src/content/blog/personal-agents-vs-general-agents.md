@@ -227,4 +227,4 @@ bare: true
 <li><strong>Grow the harness gradually.</strong> Don’t try to boil the ocean. Build the minimum, then add pieces as the agent needs them.</li>
 <li><strong>Treat managed vs. self-managed as a trade-off.</strong> You’re weighing speed against portability and convenience against control, and deciding who runs it and what you’re willing to pay.</li>
 </ol>
-<hr><p class="bio">Trista Pan is an AI Engineer at Tetrate, an Apache Member and Incubator Mentor, and an AWS Data Hero. Find her at <a href="https://twitter.com/tristaZero">@tristaZero</a> and <a href="https://www.linkedin.com/in/panjuan">linkedin.com/in/panjuan</a>.</p></div>
+</div>

@@ -263,4 +263,4 @@ bare: true
     <li>Rajasekaran, P. (Anthropic) — <a href="https://www.anthropic.com/engineering/harness-design-long-running-apps">Harness Design for Long-Running Application Development</a>.</li>
     <li>Osmani, A. — <a href="https://addyosmani.com/blog/agent-harness-engineering/">Agent Harness Engineering</a>.</li>
     <li>Gupta, A. — <a href="https://www.news.aakashg.com/p/2025-agents-2026-harnesses">2025 Was Agents. 2026 Is Agent Harnesses.</a></li>
-  </ol><hr><p class="bio">Trista Pan is an AI Engineer at Tetrate, an Apache Member and Incubator Mentor, and an AWS Data Hero. Find her at <a href="https://twitter.com/tristaZero">@tristaZero</a> and <a href="https://www.linkedin.com/in/panjuan">linkedin.com/in/panjuan</a>.</p></div>
+  </ol></div>
