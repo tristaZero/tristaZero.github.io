@@ -9,13 +9,13 @@ import { getPostEntries } from "../data/posts";
 const posts = await getPostEntries();
 const feed = buildFeed(posts, 14);
 
-const archiveSections = [
+const workSections = [
   { emoji: "📝", label: "Blog", href: "/blog", count: posts.length, desc: "My own writing, hosted here." },
-  { emoji: "📚", label: "Publications", href: "/archive#publications", count: byKind("publication").length, desc: "Peer-reviewed paper and book." },
-  { emoji: "✍️", label: "Articles", href: "/archive#articles", count: byKind("article").length, desc: "Long-form writing on AI agents, agent harnesses, AI gateways, databases, big data & open source." },
-  { emoji: "🗓️", label: "Activities", href: "/archive#activities", count: byKind("talk").length, desc: "Talks, panels & appearances, 2019–2026." },
-  { emoji: "🎙️", label: "Podcasts", href: "/archive#podcasts", count: byKind("podcast").length, desc: "Guest and host episodes." },
-  { emoji: "🎬", label: "Videos", href: "/archive#videos", count: byKind("video").length, desc: "Recorded talk sessions." },
+  { emoji: "📚", label: "Publications", href: "/work#publications", count: byKind("publication").length, desc: "Peer-reviewed paper and book." },
+  { emoji: "✍️", label: "Articles", href: "/work#articles", count: byKind("article").length, desc: "Long-form writing on AI agents, agent harnesses, AI gateways, databases, big data & open source." },
+  { emoji: "🗓️", label: "Activities", href: "/work#activities", count: byKind("talk").length, desc: "Talks, panels & appearances, 2019–2026." },
+  { emoji: "🎙️", label: "Podcasts", href: "/work#podcasts", count: byKind("podcast").length, desc: "Guest and host episodes." },
+  { emoji: "🎬", label: "Videos", href: "/work#videos", count: byKind("video").length, desc: "Recorded talk sessions." },
 ];
 ---
 
@@ -63,7 +63,7 @@ const archiveSections = [
         <span class="h-5 w-1 rounded-full bg-gradient-to-b from-accent to-violet-500" aria-hidden="true"></span>
         Latest
       </h2>
-      <a href="/archive" class="text-sm font-medium text-neutral-500 hover:text-accent dark:text-neutral-400">
+      <a href="/work" class="text-sm font-medium text-neutral-500 hover:text-accent dark:text-neutral-400">
         View all &rarr;
       </a>
     </div>
@@ -75,18 +75,18 @@ const archiveSections = [
     </div>
   </section>
 
-  <!-- Explore the archive -->
+  <!-- Explore my work -->
   <section class="mx-auto max-w-5xl px-4 py-10 sm:px-6" data-reveal>
     <h2 class="flex items-center gap-2.5 text-xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-100">
       <span class="h-5 w-1 rounded-full bg-gradient-to-b from-sky-500 to-emerald-500" aria-hidden="true"></span>
-      Explore the archive
+      Explore my work
     </h2>
     <p class="mt-2 max-w-2xl text-sm text-neutral-500 dark:text-neutral-400">
       Browse the full history of older articles and conference talks, plus podcasts and videos.
     </p>
     <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       {
-        archiveSections.map((s) => (
+        workSections.map((s) => (
           <a
             href={s.href}
             class="group card-lift rounded-xl border border-neutral-200/80 bg-white/60 p-5 backdrop-blur-sm hover:border-accent/50 hover:bg-white dark:border-neutral-800/80 dark:bg-neutral-900/40 dark:hover:bg-neutral-900/70"

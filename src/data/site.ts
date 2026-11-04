@@ -19,7 +19,7 @@ export type NavItem = { label: string; href: string };
 export const nav: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "Blog", href: "/blog" },
-  { label: "Archive", href: "/archive" },
+  { label: "Work", href: "/work" },
   { label: "About", href: "/about" },
 ];
 
