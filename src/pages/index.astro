@@ -12,7 +12,7 @@ const feed = buildFeed(posts, 14);
 const archiveSections = [
   { emoji: "📝", label: "Blog", href: "/blog", count: posts.length, desc: "My own writing, hosted here." },
   { emoji: "📚", label: "Publications", href: "/archive#publications", count: byKind("publication").length, desc: "Peer-reviewed paper and book." },
-  { emoji: "✍️", label: "Articles", href: "/archive#articles", count: byKind("article").length, desc: "Long-form writing on databases, big data & open source." },
+  { emoji: "✍️", label: "Articles", href: "/archive#articles", count: byKind("article").length, desc: "Long-form writing on AI agents, agent harnesses, AI gateways, databases, big data & open source." },
   { emoji: "🗓️", label: "Activities", href: "/archive#activities", count: byKind("talk").length, desc: "Talks, panels & appearances, 2019–2026." },
   { emoji: "🎙️", label: "Podcasts", href: "/archive#podcasts", count: byKind("podcast").length, desc: "Guest and host episodes." },
   { emoji: "🎬", label: "Videos", href: "/archive#videos", count: byKind("video").length, desc: "Recorded talk sessions." },
