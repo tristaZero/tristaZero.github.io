@@ -43,7 +43,7 @@ export const talks: Entry[] = [
     title: "From Building AI Agents to Agent Harness: Reliable, Scalable & Cost-Efficient Systems",
     url: "https://x.com/tristaZero/status/2066813895952720172",
     date: "2026-06-16",
-    source: "Shanghai",
+    source: "AWS Summit Shanghai 2026",
     kind: "talk",
     featured: false,
   },
