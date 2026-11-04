@@ -6,6 +6,15 @@ import type { Entry } from "./types";
 export const articles: Entry[] = [
   // ---- Technical ----
   {
+    title: "The Agent Harness: What It Is and Two Ways to Build One",
+    url: "https://www.infoq.com/articles/agent-harness-build-one/",
+    date: "2026-09-25",
+    source: "InfoQ",
+    category: "Technical",
+    kind: "article",
+    featured: true,
+  },
+  {
     title: "Creating a Secure Distributed Database Cluster Leveraging Your Existing DBMS",
     url: "https://www.infoq.com/articles/secure-distributed-database-cluster/",
     date: "2022-09",
